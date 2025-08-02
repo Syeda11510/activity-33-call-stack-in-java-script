@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            call stack
+        </title>
+    </head>
+    <body>
+        <h1>CALL STACK</h1>
+
+        <script>
+            function first(){
+                console.log("hey I am the first function")
+                second()
+            }
+
+            function second(){
+                 console.log("hey I am the second function")
+               
+            }
+
+            function third(){
+                                console.log("hey I am the third function")
+                                first()
+
+            }
+
+            third()
+        </script>
+    </body>
+</html>
